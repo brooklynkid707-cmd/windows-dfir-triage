@@ -1,3 +1,5 @@
+![Windows DFIR Triage](docs/images/cover.png)
+
 # Windows DFIR Triage (`dfirt`)
 
 Windows endpoint forensic triage for Tier 2 SOC escalations: parse KAPE / Eric Zimmerman tool output and Sysmon, rebuild process trees, prove execution, hunt persistence and lateral movement, and produce a court-ready triage report with evidence integrity.
